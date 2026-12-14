@@ -16,26 +16,16 @@
   <meta name="twitter:description" content="The only domain with no moat. Make an offer.">
   <meta property="og:type" content="website">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%B0%3C/text%3E%3C/svg%3E">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "No-Moat.com domain name",
-    "description": "The domain name no-moat.com, for sale.",
-    "url": "https://no-moat.com/"
-  }
-  </script>
   <style>
     :root {
-      --bg: #f6f2e9;
-      --card: #fffdf8;
+      --bg: #ffffff;
+      --card: #f6f6f5;
       --fg: #1b1a17;
-      --muted: #75716a;
-      --line: #e3ddcf;
+      --muted: #66625b;
+      --line: #e2e2df;
       --accent: #1b1a17;
-      --accent-fg: #f6f2e9;
+      --accent-fg: #ffffff;
       --pop: #e8553d;
-      --dot: #e6dfce;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -47,7 +37,6 @@
         --accent: #f3efe6;
         --accent-fg: #121110;
         --pop: #ff7a63;
-        --dot: #1e1c19;
       }
     }
     * { box-sizing: border-box; }
@@ -55,8 +44,6 @@
     body {
       min-height: 100vh;
       background-color: var(--bg);
-      background-image: radial-gradient(var(--dot) 1.2px, transparent 1.2px);
-      background-size: 22px 22px;
       color: var(--fg);
       font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       line-height: 1.55;
@@ -78,7 +65,6 @@
       border-radius: 999px;
       padding: 6px 14px;
     }
-    .tag .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--pop); margin-right: 8px; vertical-align: 1px; }
 
     h1 {
       font-family: ui-serif, Georgia, "Times New Roman", serif;
@@ -94,35 +80,10 @@
     .scene .line { stroke: var(--fg); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
     .scene .fill { fill: var(--card); }
     .scene text { fill: var(--fg); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
-    .flag { fill: var(--pop); transform-origin: 160px 22px; animation: wave 2.4s ease-in-out infinite; }
-    @keyframes wave { 0%,100% { transform: skewY(0deg); } 50% { transform: skewY(-10deg); } }
+    .flag { fill: var(--pop); }
 
     .sub { color: var(--muted); font-size: 1.1rem; margin: 20px 0 32px; }
 
-    .price {
-      display: inline-block;
-      position: relative;
-      font-size: clamp(2rem, 8vw, 3.2rem);
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      font-variant-numeric: tabular-nums;
-      margin: 0;
-      padding: 12px 28px 12px 36px;
-      background: var(--card);
-      border: 2px solid var(--fg);
-      border-radius: 14px;
-      transform: rotate(-1.5deg);
-      box-shadow: 4px 4px 0 var(--fg);
-    }
-    .price::before {
-      content: "";
-      position: absolute; left: 12px; top: 50%;
-      width: 10px; height: 10px; margin-top: -5px;
-      border-radius: 50%;
-      border: 2px solid var(--fg);
-      background: var(--bg);
-    }
-    .price small { font-size: .38em; color: var(--muted); font-weight: 600; letter-spacing: .08em; margin-left: 6px; }
 
     .btn {
       display: inline-block;
@@ -206,14 +167,13 @@
     footer span { display: inline-block; }
 
     @media (prefers-reduced-motion: reduce) {
-      .flag { animation: none; }
       .btn { transition: none; }
     }
   </style>
 </head>
 <body>
   <main>
-    <span class="tag"><span class="dot"></span>Domain for sale</span>
+    <span class="tag">Domain for sale</span>
     <h1>no-moat.com</h1>
 
     <svg class="scene" viewBox="0 0 320 170" role="img" aria-label="A small castle with a completely dry moat.">
@@ -237,10 +197,7 @@
       <text x="288" y="98" font-size="8" text-anchor="middle" font-weight="700">MOAT: 0</text>
     </svg>
 
-    <p class="sub">The only domain with no moat.<br>And it's for sale.</p>
-
-    <p class="price">For sale</p>
-    <p class="sub" style="margin:16px 0 0">Send me an offer by email.</p>
+    <p class="sub">The only domain with no moat.</p>
 
     <div class="hero-actions">
       <a class="btn" href="mailto:yashjadeja227@gmail.com?subject=Interested%20in%20no-moat.com">Make an offer</a>
@@ -252,20 +209,14 @@
         <code>yashjadeja227@gmail.com</code>
         <button class="copy" type="button" data-email="yashjadeja227@gmail.com">Copy</button>
       </div>
-      <p class="hint">If the button doesn't open your mail app, copy the address and email from wherever you like.</p>
     </div>
 
-
-    <section class="cta">
-      <p class="punch">Since there's no moat left anymore, why not own the only no-moat.com?</p>
-    </section>
 
     <section>
       <h2>Why it's a good buy</h2>
       <ul class="list">
         <li><b>Six letters, two words.</b><span>Easy to say, easy to spell, easy to remember. Works on a podcast, on a slide, in a hallway.</span></li>
-        <li><b>It has a point of view.</b><span>Not another buzzword soup name. It says something, and people will ask about it.</span></li>
-        <li><b>It's a .com.</b><span>The one people type by default, and the one investors take seriously.</span></li>
+        <li><b>It's a .com.</b><span>The one people type by default.</span></li>
         <li><b>Fits a lot of things.</b><span>A startup, an indie product, a dev tool, a newsletter, a fund, a consultancy, an AI company.</span></li>
         <li><b>Safe handover.</b><span>Paid through Escrow.com, so your money is held until the domain is in your account.</span></li>
       </ul>
@@ -276,15 +227,8 @@
       <p>In 2023 a leaked Google memo said "We have no moat, and neither does OpenAI", arguing that open-source AI was catching up with the big labs. Since then "no moat" has become shorthand for open-source AI, cheap alternatives to expensive SaaS, and businesses that win without lock-in.</p>
     </section>
 
-    <section>
-      <h2>How to buy it</h2>
-      <p class="punch">Email me with an offer.</p>
-      <p>A short, memorable .com with an idea behind it. I reply to every serious offer within a day, and the sale goes through Escrow.com.</p>
-    </section>
-
     <section class="cta">
       <h2>Interested?</h2>
-      <p class="punch">Be the one who owns it.</p>
       <div class="mailcard">
         <p class="label">Email</p>
         <div class="mailrow">
@@ -293,7 +237,7 @@
         </div>
       </div>
       <div class="hero-actions">
-        <a class="btn" href="mailto:yashjadeja227@gmail.com?subject=Interested%20in%20no-moat.com">Open in my mail app</a>
+        <a class="btn" href="mailto:yashjadeja227@gmail.com?subject=Interested%20in%20no-moat.com">Make an offer</a>
       </div>
     </section>
 
